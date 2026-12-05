@@ -1,11 +1,11 @@
 {
-  "version": "1.9.0",
-  "notes": "Współpraca z Foldhubem: aktualizacje przez Foldhub z kopią danych, wspólny język i motyw / Works with Foldhub: updates through Foldhub with a data backup, shared language and theme.",
-  "pub_date": "2026-12-03T13:53:21Z",
+  "version": "1.9.1",
+  "notes": "Własna belka okna z zielonym paskiem i trafniejsze ostrzeżenia o ogłoszeniach / Own title bar with a green strip and more accurate posting warnings.",
+  "pub_date": "2026-12-05T23:49:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNXhBeTY1OU5uNTRHSGtPOFZzbFd6MWxTMnBXM1VtUmVmWVlSbGRsK1FSbHArYWllcmZWMXB3YnFNQXVWLzYyRENDcWxkTHJyeGZsbUtwWG8yY3I0c1l6WDA3ZklOWFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA1ODg3CWZpbGU6S2Fpcm9zZm9sZF8xLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjAKR21pMWtmM1p3cmEyK0FtY2Zrd0RnaWRqMkJXUVlmQm1GdklBSW5YWVpzNnVKN2Y0czJGR29iMGlJY0FJNGxtbkg4OU9ZWnpoZVR4MHlxOHhYcnI4Q1E9PQo=",
-      "url": "https://raw.githubusercontent.com/Crimyan/kairosfold/main/pobierz/Kairosfold_1.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNXhBeTY1OU5uNTI5MjJNY1IyTFlNZUxSTTZMaVZIb2xwa3NDdDdsMXZ6RUJKNjZwdWhJdmExd1hmMzhLdndKdnJlK1UvRWdZYjE1QW1RZHFaa2VZdkM2UTgvbDc1ZndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE0NTE1CWZpbGU6S2Fpcm9zZm9sZF8xLjkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjEKeGFLWUZBcDJ4cHB5d09na0oxclRSNTh3VHpHVWx2dHh6K3BORG16b1FCSlNpOGhBTlRpdW9CeElKNFVSSXdseXplNUN5TkQvdE5lQVpJZG5FT1FBREE9PQo=",
+      "url": "https://raw.githubusercontent.com/Crimyan/kairosfold/main/pobierz/Kairosfold_1.9.1_x64-setup.exe"
     }
   }
 }
